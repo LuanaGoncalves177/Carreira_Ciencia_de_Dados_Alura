@@ -1,0 +1,5 @@
+Pandas - Conhecendo a biblioteca
+
+1. Importar a base de dados
+2. Explorar as características gerais do dados 
+3. Realizar a análise exploratória dos dados 
